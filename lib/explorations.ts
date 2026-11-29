@@ -19,24 +19,11 @@ export type ExplorationEntry = {
   description?: string
   /** ISO 8601 date for Article structured data + sitemap */
   publishedAt?: string
-  /** Override hover label for unpublished pieces */
-  pendingLabel?: string
   /** Optional keywords for metadata */
   keywords?: string[]
 }
 
 export const explorations: ExplorationEntry[] = [
-  {
-    year: 2026,
-    title: "Building for a World of Abundance",
-    date: "08.10.26",
-    pendingLabel: "Coming soon...",
-  },
-  {
-    year: 2026,
-    title: "Logistics Renaissance",
-    date: "03.04.26",
-  },
   {
     year: 2025,
     title: "GETASAP",
@@ -53,16 +40,6 @@ export const explorations: ExplorationEntry[] = [
       "cold chain",
       "produce distribution",
     ],
-  },
-  {
-    year: 2025,
-    title: "Teaching AI What's Wrong Is Hard",
-    date: "06.01.25",
-  },
-  {
-    year: 2023,
-    title: "Machines That Tell the Truth",
-    date: "12.05.23",
   },
   {
     year: 2022,
