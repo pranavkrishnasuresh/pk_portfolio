@@ -40,9 +40,9 @@ export default function AuraLanding() {
           </h2>
 
           <div className="text-base leading-[1.7] text-black [&>*]:break-words [&>*+*]:mt-4 sm:text-[17px] sm:[&>*+*]:mt-5">
-            <div className="relative float-right mb-3 ml-3 h-[100px] w-[100px] overflow-hidden rounded-full border border-black/10 [shape-outside:circle()] min-[400px]:ml-4 min-[400px]:h-[115px] min-[400px]:w-[115px] sm:mb-2 sm:ml-8 sm:h-[175px] sm:w-[175px]">
+            <div className="relative float-right mb-3 ml-3 h-[100px] w-[100px] overflow-hidden rounded-full border border-transparent bg-[#e9eaec] [shape-outside:circle()] min-[400px]:ml-4 min-[400px]:h-[115px] min-[400px]:w-[115px] sm:mb-2 sm:ml-8 sm:h-[175px] sm:w-[175px]">
               <Image
-                src="/portrait.jpg"
+                src="/portrait-photoroom.png"
                 alt="Pranavkrishna Suresh"
                 width={1206}
                 height={1639}
