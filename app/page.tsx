@@ -8,6 +8,7 @@ import {
   LinkPreviewPrefetcher,
 } from "@/components/ui/hover-link-preview"
 import { personJsonLd, websiteJsonLd } from "@/lib/seo"
+import { siteConfig } from "@/lib/site"
 
 const previewLinkClassName =
   "font-semibold text-[#555] border-b border-[#ddd] pb-px no-underline hover:border-[#555] transition-colors"
@@ -39,14 +40,14 @@ export default function AuraLanding() {
           </h2>
 
           <div className="text-base leading-[1.7] text-black [&>*]:break-words [&>*+*]:mt-4 sm:text-[17px] sm:[&>*+*]:mt-5">
-            <div className="float-right mb-3 ml-3 h-[88px] w-[88px] overflow-hidden rounded-full border border-black/15 [shape-outside:circle()] min-[400px]:ml-4 min-[400px]:h-[100px] min-[400px]:w-[100px] sm:mb-2 sm:ml-8 sm:h-[150px] sm:w-[150px]">
+            <div className="relative float-right mb-3 ml-3 h-[100px] w-[100px] overflow-hidden rounded-full border border-black/10 [shape-outside:circle()] min-[400px]:ml-4 min-[400px]:h-[115px] min-[400px]:w-[115px] sm:mb-2 sm:ml-8 sm:h-[175px] sm:w-[175px]">
               <Image
-                src="/headshot.png"
+                src="/portrait.jpg"
                 alt="Pranavkrishna Suresh"
-                width={150}
-                height={150}
-                className="h-full w-full object-cover grayscale-[35%]"
-                sizes="(max-width: 400px) 88px, (max-width: 640px) 100px, 150px"
+                width={1206}
+                height={1639}
+                className="absolute left-1/2 top-1/2 h-auto w-[235%] max-w-none -translate-x-[72.5%] -translate-y-[54%]"
+                sizes="(max-width: 399px) 235px, (max-width: 639px) 271px, 412px"
                 priority
               />
             </div>
@@ -69,11 +70,6 @@ export default function AuraLanding() {
               AI-enabled freight brokerage.
             </div>
 
-            <p>
-              I&apos;m driven by the belief that AI can transform the critical industries civilization
-              depends on to unlock abundance for all, and I want to help build that future.
-            </p>
-
             <div>
               We&apos;re backed by{" "}
               <HoverLinkPreview
@@ -85,6 +81,14 @@ export default function AuraLanding() {
               , Paul Graham, and General Catalyst to supercharge the world&apos;s oldest industry with
               the power of AI.
             </div>
+
+            <p>
+              For inquiries, reach me here:{" "}
+              <a href={`mailto:${siteConfig.email}`} className="no-underline">
+                krishnasljrs at gmail dot com
+              </a>
+              .
+            </p>
           </div>
         </section>
 

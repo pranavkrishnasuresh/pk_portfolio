@@ -7,6 +7,7 @@ export const siteConfig = {
   twitter: "@pkrishnasuresh",
   twitterUrl: "https://x.com/PKrishnaSuresh",
   linkedinUrl: "https://linkedin.com/in/pranavkrishnasuresh",
+  instagramUrl: "https://www.instagram.com/pkrishna.suresh/",
   email: "krishnasljrs@gmail.com",
   ogImage: "/headshot.png",
 }

@@ -1,4 +1,4 @@
-import { Linkedin, Mail } from "lucide-react"
+import { Instagram, Linkedin, Mail } from "lucide-react"
 import { siteConfig } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
@@ -31,6 +31,15 @@ export function SiteFooter({ className }: { className?: string }) {
           className="inline-flex h-11 w-11 items-center justify-center transition-colors hover:text-black sm:h-auto sm:w-auto"
         >
           <Linkedin className="h-4 w-4 sm:h-3.5 sm:w-3.5" />
+        </a>
+        <a
+          href={siteConfig.instagramUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          className="inline-flex h-11 w-11 items-center justify-center transition-colors hover:text-black sm:h-auto sm:w-auto"
+        >
+          <Instagram className="h-4 w-4 sm:h-3.5 sm:w-3.5" />
         </a>
         <a
           href={`mailto:${siteConfig.email}`}
