@@ -42,12 +42,12 @@ export default function AuraLanding() {
           <div className="text-base leading-[1.7] text-black [&>*]:break-words [&>*+*]:mt-4 sm:text-[17px] sm:[&>*+*]:mt-5">
             <div className="relative float-right mb-3 ml-3 h-[100px] w-[100px] overflow-hidden rounded-full border border-transparent bg-[radial-gradient(ellipse_at_33%_62%,#d0ddec_0%,#b4c1d1_42%,#8b97aa_100%)] [shape-outside:circle()] min-[400px]:ml-4 min-[400px]:h-[115px] min-[400px]:w-[115px] sm:mb-2 sm:ml-8 sm:h-[175px] sm:w-[175px]">
               <Image
-                src="/portrait-photoroom.png"
+                src="/glasses-headshot.png"
                 alt="Pranavkrishna Suresh"
-                width={1206}
-                height={1639}
-                className="absolute left-1/2 top-1/2 h-auto w-[235%] max-w-none -translate-x-[72.5%] -translate-y-[54%]"
-                sizes="(max-width: 399px) 235px, (max-width: 639px) 271px, 412px"
+                width={540}
+                height={526}
+                className="h-full w-full object-cover"
+                sizes="(max-width: 399px) 100px, (max-width: 639px) 115px, 175px"
                 priority
               />
             </div>
