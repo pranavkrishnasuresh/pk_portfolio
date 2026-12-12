@@ -90,13 +90,13 @@ export default function WhyScienceIsStillSlowPage() {
 
             <figure className="my-8 sm:my-10">
               <a
-                href="/explorations/gtri-engineering-poster.pdf"
+                href="/essays/gtri-engineering-poster.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="block overflow-hidden rounded-lg border border-black/10 bg-white"
               >
                 <Image
-                  src="/explorations/gtri-engineering-poster.jpg"
+                  src="/essays/gtri-engineering-poster.jpg"
                   alt="GTRI Engineering Poster: Automated Stem Cell Sample Handling System"
                   width={1600}
                   height={1200}

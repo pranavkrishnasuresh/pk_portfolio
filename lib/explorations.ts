@@ -26,7 +26,7 @@ export type ExplorationEntry = {
 export const explorations: ExplorationEntry[] = [
   {
     year: 2025,
-    title: "GETASAP",
+    title: "GETASAP: AI-Native Fresh Produce Logistics",
     date: "08.01.25",
     slug: "getasap",
     publishedAt: "2025-08-01",
