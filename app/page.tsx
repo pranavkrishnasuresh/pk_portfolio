@@ -254,7 +254,7 @@ export default function AuraLanding() {
                 <span className="shrink-0 text-sm text-black">August 2023 - May 2027</span>
               </div>
               <p className="mb-3 text-sm text-black">
-                BS in Computer Science (Specialization in AI, System Architecture)
+                BS in Computer Science (Specialization in AI, Media)
               </p>
               <div className="space-y-2 text-[14px] leading-relaxed text-black sm:text-[15px]">
                 <div className="grid grid-cols-[0.75rem_1fr] gap-x-2 sm:grid-cols-[1rem_1fr] sm:gap-x-3">
